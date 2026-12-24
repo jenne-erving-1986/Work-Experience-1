@@ -179,6 +179,9 @@ img {
   display: block;
 }
 
+.menu__backdrop.menu--close {
+  display: none;
+}
 
 .nav-links {
   display: flex;
@@ -489,6 +492,17 @@ img {
   grid-template-columns: repeat(3, 1fr);
   gap: 28px;
 }
+/* Burger menu */
+
+.btn-menu {
+ 
+}
+
+
+
+
+
+
 
 /* Card grid */
 
