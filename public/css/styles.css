@@ -255,7 +255,8 @@ img {
   content: "";
   position: absolute;
   width: 100%;
-  top: 3px;
+  bottom: -3px;
+  left: 0;
   visibility: hidden;
   height: 2px;
   border-radius: 9999px;
@@ -863,6 +864,9 @@ img {
     color: white;
     background: transparent;
     border: none;
+  }
+  .playbook-grid {
+    grid-template-columns: repeat(1, 1fr);
   }
 }
 
