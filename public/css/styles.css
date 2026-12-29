@@ -856,21 +856,14 @@ img {
   .playbook-grid {
     grid-template-columns: repeat(1, 1fr);
   }
-  .hero-image {
-    width: 75%;
-    display: block;
-    
-  }
-  h1 {
-    font-size: 48px;
-  }
-  .lead {
-    font-size: 18px;
-  }
   .btn__menu {
     margin-left: auto;
 }
+  .hero-inner {
+    flex-direction: column-reverse;
+  }
 }
+
 
 
 @media (max-width: 768px) {
@@ -908,6 +901,22 @@ img {
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
+   .hero-inner {
+    flex-direction: column-reverse;
+  }
+
+  .hero-media {
+    width: 100%;
+  }
+
+  .site-header--home .container,
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+  }
+
+  .site-header--home nav {
+    width: 100%;
+  }
 }
 
 @media (max-width: 480px) {
@@ -929,21 +938,3 @@ img {
 }
 
 
-@media (max-width: 768px) {
-  .hero-inner {
-    flex-direction: column;
-  }
-
-  .hero-media {
-    width: 100%;
-  }
-
-  .site-header--home .container,
-  .site-header--home .nav-links {
-    flex-wrap: wrap;
-  }
-
-  .site-header--home nav {
-    width: 100%;
-  }
-}
